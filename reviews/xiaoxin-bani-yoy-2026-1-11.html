@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>小新糯叽叽的店 · 2026 vs 2025 年 1-11月同比复盘诊断 | DIBP</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script><style>
+:root{--canvas:#f4f6f8;--surface:#fff;--ink:#1f2329;--ink2:#5a606a;--muted:#8f959e;--line:#e5e6eb;--accent:#ff2442;--accent-bg:#fff0f2;--green:#00b96b;--green-bg:#e8f8f1;--blue:#1890ff;--orange:#fa8c16;--orange-bg:#fff7e6;--radius:12px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--canvas);color:var(--ink);line-height:1.6;padding:24px 16px}
+.wrap{max-width:1180px;margin:0 auto}
+.header{background:linear-gradient(135deg,#1f2329,#2e3440);color:#fff;padding:32px 36px;border-radius:var(--radius);margin-bottom:20px;position:relative;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.header::after{content:'';position:absolute;right:-20px;bottom:-30px;width:220px;height:220px;background:radial-gradient(circle,rgba(255,36,66,.15),rgba(255,36,66,0) 70%);border-radius:50%}
+.header-tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;background:rgba(255,255,255,.12);padding:4px 12px;border-radius:20px;margin-bottom:14px}
+.header h1{font-size:26px;font-weight:700;margin-bottom:8px}
+.header .meta{font-size:13px;color:rgba(255,255,255,.75)}
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+.kpi{background:var(--surface);border-radius:var(--radius);padding:20px 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.kpi .lab{font-size:12px;color:var(--muted);margin-bottom:6px}
+.kpi .val{font-size:26px;font-weight:800}
+.kpi .sub{font-size:12px;color:var(--ink2);margin-top:6px}
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.toc a{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:6px 16px;font-size:13px;color:var(--ink2);text-decoration:none}
+.section{background:var(--surface);border-radius:var(--radius);padding:28px 32px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.sec-num{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:700;width:26px;height:26px;line-height:26px;text-align:center;border-radius:8px;margin-right:10px}
+.section h2{display:flex;align-items:center;font-size:20px;margin-bottom:6px}
+.section .sec-sub{font-size:13px;color:var(--muted);margin-bottom:18px;margin-left:36px}
+h3{font-size:16px;margin:20px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+.judge{background:var(--accent-bg);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px;font-size:14px;margin-bottom:18px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-bottom:14px}
+th{background:#f7f8fa;color:var(--ink2);font-weight:600;padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid #f0f1f3}
+tr:hover td{background:#fafbfc}
+.up{color:var(--green);font-weight:700}.down{color:var(--accent);font-weight:700}.flat{color:var(--muted)}
+.note{background:#f7f8fa;border-radius:8px;padding:14px 18px;font-size:13.5px;color:var(--ink2);margin-bottom:14px;line-height:1.8}
+.note b{color:var(--ink)}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.mini-card{background:#f7f8fa;border-radius:8px;padding:14px 16px}
+.mini-card h4{font-size:14px;margin-bottom:10px;color:var(--ink)}
+.chart{width:100%;height:320px;margin-bottom:14px}
+.pill{display:inline-block;font-size:12px;padding:2px 10px;border-radius:12px;margin-right:6px}
+.pill.red{background:var(--accent-bg);color:var(--accent)}.pill.green{background:var(--green-bg);color:var(--green)}.pill.blue{background:#e8f3ff;color:var(--blue)}.pill.orange{background:var(--orange-bg);color:var(--orange)}
+.footer{font-size:12px;color:var(--muted);padding:16px 8px;line-height:1.8}
+ul.tight{padding-left:20px;font-size:13.5px;color:var(--ink2)}
+ul.tight li{margin-bottom:6px}
+.action{border-left:4px solid var(--blue);background:#f7f9fc;padding:14px 18px;border-radius:8px;margin-bottom:12px;font-size:14px}
+.action b.tag{color:var(--blue)}
+</style></head><body><div class="wrap">
+<div class="header">
+<div class="header-tag">📊 交易客户复盘 · 2026 vs 2025 年 1-11月同比诊断</div>
+<h1>小新糯叽叽的店 · 1-11月同比经营诊断</h1>
+<div class="meta">零食/坚果/特产 → 蜜饯/枣类/梅/果干/冻干 · AM：诺亚(单恩浩) · 稳定期 · 店铺分 4.7 · 统计周期：2026-01-01~11-30 vs 2025-01-01~11-30（各334天）</div>
+</div>
+<div class="kpi-row">
+<div class="kpi"><div class="lab">2025年 1-11月 全域 DGMV</div><div class="val">590.4万</div><div class="sub">笔记主导（72.5%）· 商卡 27.5% · 4月单月 102.3w 为全年峰值</div></div>
+<div class="kpi"><div class="lab">2026年 1-11月 全域 DGMV</div><div class="val" style="color:var(--accent)">306.2万</div><div class="sub">同比 -48.1%（-284.2w；载体归因306.1w）</div></div>
+<div class="kpi"><div class="lab">8-11月 同期可比段</div><div class="val" style="color:var(--orange)">-39.4%</div><div class="sub">160.5w → 97.2w · 1-7月 -51.4%（429.9w→209.0w）</div></div>
+</div>
+<div class="kpi-row">
+<div class="kpi"><div class="lab">笔记载体大幅收缩</div><div class="val" style="color:var(--accent)">-53.9%</div><div class="sub">427.8w → 197.4w · 占比 72.5%→64.5% · 商卡 -33.2%</div></div>
+<div class="kpi"><div class="lab">商笔单篇拿量能力</div><div class="val" style="color:var(--orange)">篇均曝光 -43.8%</div><div class="sub">388 → 218 PV/篇 · 新发商笔 -18.7% · GPM +4.8%</div></div>
+<div class="kpi"><div class="lab">新客规模收缩</div><div class="val" style="color:var(--blue)">新客 -60.8%</div><div class="sub">181,245 → 74,794 人 · 贡献总降幅约 83% · 老客 -24.0%</div></div>
+</div>
+<div class="toc">
+<a href="#s1">① 基本信息 · 载体与月度</a><a href="#s2">② 场域诊断 · 四大载体漏斗</a><a href="#s3">③ 人群诊断 · 新老客分层</a><a href="#s4">④ 货品诊断 · 价格带与Top榜</a><a href="#s5">⑤ 诊断结论 · 行动建议</a>
+</div>
+<div class="note">⚠️ <b>口径前提：</b>本店两年均为完整经营期，1-11月同比即真实同口径对比；另给出 <b>8-11月可比段</b>（160.5w → 97.2w，-39.4%）观察下半年是否收窄。店播两年为 0、K播仅千元级，本店本质是"笔记 + 商卡"双载体商家。</div>
+
+<div class="section" id="s1"><h2><span class="sec-num">1</span>基本信息</h2>
+<div class="sec-sub">同比载体分布 · 月度轨迹 · 广告 vs 自然流量拆分</div>
+<div class="judge"><b>结构性判断：</b>小新糯叽叽的店 2026年1-11月全域 DGMV <b>306.2万</b>（载体归因合计 306.1w），较 2025年同期 590.4万（归因590.3w）下滑 <b>-48.1%</b>（-284.2w）。
+这是"笔记单引擎失速"的一年：<b>笔记 427.8w → 197.4w（-53.9%，减 230.4w）</b>贡献了绝大部分降幅；商卡 162.5w → 108.6w（-33.2%）跌幅较小，占比反升到 35.5%；店播两年为 0、K播仅千元级，未形成第二引擎。
+节奏上 1-7月 -51.4%、8-11月 -39.4%，下半年降幅收窄但仍未止跌。</div>
+<h3>📝 四大载体 2025 vs 2026 年 1-11月同比对比</h3>
+<table><thead><tr><th>载体</th><th>2025年 (万)</th><th>2026年 (万)</th><th>同比 %</th><th>2025 占比</th><th>2026 占比</th><th>8-11月可比段 (万)</th><th>状态定性</th></tr></thead><tbody><tr><td>K播</td><td>0.0</td><td>0.1</td><td>新增/小基数</td><td>0.0%</td><td>0.0%</td><td>0.0 → 0.1</td><td>千元级零星成交</td></tr><tr><td>笔记 (商笔)</td><td>427.8</td><td>197.4</td><td><span class="down">-53.9%</span></td><td>72.5%</td><td>64.5%</td><td>112.3 → 57.5（-48.8%）</td><td>第一载体，大幅收缩</td></tr><tr><td>商卡</td><td>162.5</td><td>108.6</td><td><span class="down">-33.2%</span></td><td>27.5%</td><td>35.5%</td><td>48.2 → 39.6（-17.9%）</td><td>货架承接，跌幅小于笔记</td></tr><tr><td>店播</td><td>0.0</td><td>0.0</td><td>—</td><td>0.0%</td><td>0.0%</td><td>0.0 → 0.0</td><td>两年均未开播</td></tr><tr><td><b>合计</b></td><td><b>590.3</b></td><td><b>306.1</b></td><td><span class="down">-48.1%</span></td><td>100.0%</td><td>100.0%</td><td>160.4 → 97.2（-39.4%）</td><td>笔记减量为主</td></tr></tbody></table>
+<div class="note">📌 口径说明：载体归因（人货场 dataset 1922）合计与全域总盘（单商家日表）存在约 0.0% 归因边界差，并列展示、不互相倒推；笔记载体归因（-53.9%）与商笔直接成交窄口径（-53.8%）是两个指标。
+全年载体变化拆解：笔记 -230.4w、商卡 -53.9w、K播 +0.1w、店播 +0.0w。</div>
+<h3>1.2 月度走势轨迹 · 25年春季高峰 vs 26年整体下台阶</h3>
+<div id="chart_month" class="chart"></div>
+<table><thead><tr><th>月份</th><th>1月</th><th>2月</th><th>3月</th><th>4月</th><th>5月</th><th>6月</th><th>7月</th><th>8月</th><th>9月</th><th>10月</th><th>11月</th></tr></thead><tbody>
+<tr><td>2025 (万)</td><td>22.2</td><td>34.3</td><td>72.7</td><td>102.3</td><td>82.1</td><td>62.6</td><td>53.7</td><td>50.8</td><td>35.6</td><td>41.6</td><td>32.5</td></tr>
+<tr><td>2026 (万)</td><td>35.0</td><td>16.9</td><td>51.0</td><td>37.3</td><td>21.1</td><td>24.5</td><td>23.2</td><td>32.7</td><td>21.3</td><td>22.1</td><td>21.1</td></tr>
+<tr><td>同比</td><td><span class="up">+57.5%</span></td><td><span class="down">-50.8%</span></td><td><span class="down">-29.8%</span></td><td><span class="down">-63.5%</span></td><td><span class="down">-74.3%</span></td><td><span class="down">-60.9%</span></td><td><span class="down">-56.8%</span></td><td><span class="down">-35.6%</span></td><td><span class="down">-40.1%</span></td><td><span class="down">-46.9%</span></td><td><span class="down">-35.0%</span></td></tr></tbody></table>
+<ul class="tight">
+<li><b>25年是"春季爆发"：</b>3-5月 72.7w / 102.3w / 82.1w 连续高位，4月 102.3w 为全年峰值，之后逐月回落至11月 32.5w；</li>
+<li><b>26年整体下了一个台阶：</b>峰值 3月仅 51.0w，4-5月 -63.5% / -74.3% 是最大缺口，25年春季的笔记爆发没有复现；</li>
+<li><b>1月是唯一同比增长月：</b>22.2w → 35.0w（+57.5%）；下半年 8月 -35.6%、9月 -40.1%、10月 -46.9%、11月 -35.0%，降幅收窄；</li>
+<li>结果变化描述不等同因果归因；活动/投放节奏未取到明细，不做推断。</li>
+</ul>
+<h3>1.3 广告 vs 自然流量拆分</h3>
+<div class="dual">
+<div class="mini-card"><h4>2026年 广告/非标/扶持类成交 DGMV</h4><div class="val" style="font-size:22px;font-weight:800">44.6万</div><div class="sub">占比 14.6% · 2025年: 80.3万 (占13.6%) · -44.5%</div></div>
+<div class="mini-card"><h4>2026年 自然流量成交 DGMV</h4><div class="val" style="font-size:22px;font-weight:800;color:var(--green)">261.6万</div><div class="sub">占比 85.4% · 2025年: 510.1万 (占86.4%) · -48.7%</div></div>
+</div>
+<div class="note">🔎 <b>流量结构信号：</b>本店是"自然流量型"商家，自然流量占成交约 85%。最大减项是 <b>MF 自然流量 248.8w → 88.9w（-64.3%）</b>，与笔记篇均曝光下滑方向一致；电商功能自然流量 126.3w→78.9w，购物tab 自然流量 4.5w→21.0w 是少数增量。
+付费侧：非标广告 52.1w→22.0w（-57.7%，MF 非标 48.7w→18.3w）、竞价广告 25.1w→21.0w（-16.3%），付费加热力度同步收缩。</div>
+</div>
+<div class="section" id="s2"><h2><span class="sec-num">2</span>场域诊断</h2>
+<div class="sec-sub">四大场域（商笔、店播、K播、商卡）全漏斗指标与深度归因</div>
+
+<h3>2.1 商笔场域 · 转化在线、单篇拿量收缩</h3>
+<table><thead><tr><th>商笔全漏斗指标</th><th>2025年 1-11月</th><th>2026年 1-11月</th><th>同比 %</th><th>8-11月可比段 (25→26)</th><th>归因诊断</th></tr></thead><tbody>
+<tr><td>商笔 DGMV (窄口径, 万)</td><td>425.4</td><td>196.4</td><td><span class="down">-53.8%</span></td><td>111.4 → 57.1（-48.7%）</td><td><b>第一载体腰斩</b></td></tr>
+<tr><td>新发商笔数 (篇)</td><td>2,458</td><td>1,998</td><td><span class="down">-18.7%</span></td><td>976 → 749（-23.3%）</td><td>供给收缩</td></tr>
+<tr><td>曝光商笔数 (篇·日累计)</td><td>533,382</td><td>417,971</td><td><span class="down">-21.6%</span></td><td>208,532 → 139,155</td><td>可曝光笔记池缩小</td></tr>
+<tr><td>篇均曝光 PV</td><td>387.8</td><td>218.0</td><td><span class="down">-43.8%</span></td><td>278.6 → 196.0</td><td><b>单篇拿量能力下滑</b></td></tr>
+<tr><td>商笔总曝光 PV (估算=篇×篇均)</td><td>20,683万</td><td>9,112万</td><td><span class="down">-55.9%</span></td><td>—</td><td>总曝光大幅收缩</td></tr>
+<tr><td>商笔 GPM (元/千曝光)</td><td>20.6</td><td>21.6</td><td><span class="up">+4.8%</span></td><td>19.2 → 20.9</td><td>单位曝光变现小升</td></tr>
+<tr><td>商笔点击率</td><td>6.42%</td><td>5.60%</td><td>-0.82pp</td><td>5.73% → 5.65%</td><td>封面/标题吸引力走弱</td></tr>
+<tr><td>商品点击率</td><td>14.6%</td><td>16.2%</td><td>+1.65pp</td><td>16.9% → 16.6%</td><td>挂车引导提升</td></tr>
+<tr><td>商品购买转化率</td><td>10.5%</td><td>11.9%</td><td>+1.35pp</td><td>10.9% → 11.2%</td><td>转化提升</td></tr>
+<tr><td>商笔笔单价 (元)</td><td>20.8</td><td>19.9</td><td><span class="down">-4.3%</span></td><td>18.2 → 20.0</td><td>基本持平</td></tr>
+</tbody></table>
+<div class="note">🎯 <b>商笔诊断结论：</b>商笔是"转化没坏、拿不到量"——商品点击率 +1.65pp、购买转化率 +1.35pp、GPM +4.8%，进到笔记的人买得更好；
+但篇均曝光 388 → 218（-43.8%）叠加新发商笔 -18.7%，总曝光约 -55.9%，导致商笔窄口径 -53.8%；8-11月可比段篇均曝光 279→196，仍未恢复。
+笔记点击率 6.42%→5.60% 同步走弱，说明封面/标题在推荐池中的竞争力下降——<b>篇均曝光下滑的本质是商家内容获取流量能力下降</b>，叠加发布量减少，双重压缩了笔记盘。</div>
+
+<h3>2.2 店播场域 · 两年均未开播（0 基数）</h3>
+<table><thead><tr><th>店播全漏斗指标</th><th>2025年 1-11月</th><th>2026年 1-11月</th><th>同比 %</th><th>归因诊断</th></tr></thead><tbody>
+<tr><td>店播 DGMV (载体归因, 万)</td><td>0.0</td><td>0.0</td><td>n/a</td><td>店播载体无成交</td></tr>
+<tr><td>有效直播间 (去重 · 店播/混播)</td><td>0</td><td>0</td><td>n/a</td><td>主播绑定商家口径下无有效店播场次</td></tr>
+<tr><td>店播开播时长 / 曝光 / GPM</td><td>0 / — / —</td><td>0 / — / —</td><td>n/a</td><td>漏斗各层无数据</td></tr>
+</tbody></table>
+<div class="note">🎯 <b>店播诊断结论：</b>两年店播均为 0（载体归因、有效直播间、店播时长三处口径一致），本节不做同比，按"0基数无法计算"处理，不伪造指标。
+本店老客 35,657 人、订单页回流 68.9w，店播是承接复购与新品演示（软糯/嘎嘣脆/白霜等口感差异）的空白阵地，见第 5 章建议。</div>
+
+<h3>2.3 K播场域 · 千元级零星成交，尚非增长引擎</h3>
+<div class="kpi-row" style="grid-template-columns:repeat(4,1fr)">
+<div class="kpi"><div class="lab">K播 DGMV (直播订单分析, 元)</div><div class="val">1,424</div><div class="sub">2025: 409 · +248.1%</div></div>
+<div class="kpi"><div class="lab">动销主播数 (去重)</div><div class="val">24</div><div class="sub">2025: 14 · +71.4%</div></div>
+<div class="kpi"><div class="lab">有效直播间 (去重)</div><div class="val">40</div><div class="sub">2025: 15 · +166.7%</div></div>
+<div class="kpi"><div class="lab">场均 DGMV (元)</div><div class="val">36</div><div class="sub">2025: 27 · +30.5%</div></div>
+</div>
+<h3>🎤 核心合作买手 TOP5 变迁对比</h3>
+<div class="dual">
+<div class="mini-card"><h4>2026年 1-11月 TOP5 买手</h4><table style="font-size:12.5px;margin:0"><thead><tr><th>买手昵称</th><th>带货件数</th><th>DGMV</th><th>场次</th></tr></thead><tbody><tr><td>李菁菁</td><td>28</td><td>375.6元</td><td>8</td></tr><tr><td>铲屎官</td><td>9</td><td>201.3元</td><td>1</td></tr><tr><td>大榕树</td><td>15</td><td>171.5元</td><td>1</td></tr><tr><td>月未圆🌈</td><td>4</td><td>77.6元</td><td>4</td></tr><tr><td>兴兴优品库</td><td>4</td><td>66.6元</td><td>3</td></tr></tbody></table></div>
+<div class="mini-card"><h4>2025年 1-11月 TOP5 买手</h4><table style="font-size:12.5px;margin:0"><thead><tr><th>买手昵称</th><th>带货件数</th><th>DGMV</th><th>场次</th></tr></thead><tbody><tr><td>沫沫爱吃辣</td><td>4</td><td>68.5元</td><td>1</td></tr><tr><td>小清愈子</td><td>1</td><td>64.9元</td><td>1</td></tr><tr><td>李诞</td><td>2</td><td>49.8元</td><td>2</td></tr><tr><td>太行山野果果</td><td>1</td><td>29.9元</td><td>1</td></tr><tr><td>饼干妈妈爱吃饼干</td><td>1</td><td>28.9元</td><td>1</td></tr></tbody></table></div>
+</div>
+<table><thead><tr><th>主播粉丝层级</th><th>2025 DGMV (元)</th><th>2026 DGMV (元)</th><th>同比</th><th>层内主播数 (25→26)*</th></tr></thead><tbody><tr><td>100w+</td><td>66.7</td><td>55.8</td><td>小基数</td><td>2 → 2</td></tr><tr><td>50w-100w</td><td>20.9</td><td>0.0</td><td>小基数</td><td>1 → 0</td></tr><tr><td>10w-50w</td><td>64.7</td><td>135.5</td><td>小基数</td><td>3 → 5</td></tr><tr><td>1w-10w</td><td>133.2</td><td>545.2</td><td>小基数</td><td>4 → 6</td></tr><tr><td>5k-1w</td><td>87.8</td><td>42.7</td><td>小基数</td><td>2 → 1</td></tr><tr><td>1k-5k</td><td>20.9</td><td>478.9</td><td>小基数</td><td>1 → 5</td></tr><tr><td>500-1k</td><td>14.9</td><td>165.8</td><td>小基数</td><td>1 → 5</td></tr></tbody></table>
+<div class="note">🎯 <b>K播诊断结论：</b>K播两年都只是零星成交：直播订单分析口径 409 → 1,424 元，主播 14→24 位、直播间 15→40 场，场均仅 36 元，占全域不足 0.1%。
+26年合作面有所扩大（李菁菁 8 场、376 元居首），但单场体量极小，<b>不能用"头K流失/合作面收窄"解释本店下滑</b>；K播是待验证的潜在第三载体，而非本期诊断重点。<br>
+⚠️ 口径：K播载体归因（dataset 1922）为 0→1,106 元，与直播订单分析（dataset 4761，有效订单+k播）口径不同、不混算；样本过小，分层同比不计算；*分层主播数跨层去重，不可加总。</div>
+
+<h3>2.4 商卡场域 · 下滑 (-33.2%)，复购入口走弱、购物 Tab 补位</h3>
+<div class="kpi-row" style="grid-template-columns:repeat(4,1fr)">
+<div class="kpi"><div class="lab">商卡 DGMV (万)</div><div class="val">108.6</div><div class="sub">2025: 162.5 · -33.2%</div></div>
+<div class="kpi"><div class="lab">商卡全店占比</div><div class="val">35.5%</div><div class="sub">2025: 27.5% · +7.9pp</div></div>
+<div class="kpi"><div class="lab">商卡 · 电商功能入口</div><div class="val">77.3万</div><div class="sub">2025: 125.0w · -38.2%</div></div>
+<div class="kpi"><div class="lab">商卡 · 搜索入口</div><div class="val">8.5万</div><div class="sub">2025: 11.3w · -25.3%</div></div>
+</div>
+<h3>🛒 商卡核心入口同比对比（商卡DGMV · 按场域入口拆分）</h3>
+<table><thead><tr><th>入口类型</th><th>2025年 (万)</th><th>2026年 (万)</th><th>同比 %</th><th>2026 商卡内占比</th><th>诊断要点</th></tr></thead><tbody><tr><td>电商功能 · 订单页</td><td>108.7</td><td>68.9</td><td><span class="down">-36.6%</span></td><td>63.5%</td><td>复购基本盘，随老客收缩</td></tr><tr><td>购物 Tab (市集推荐)</td><td>2.7</td><td>10.5</td><td><span class="up">+293.0%</span></td><td>9.7%</td><td>唯一大增量，平台推荐承接</td></tr><tr><td>电商功能 · 购物车页</td><td>16.0</td><td>8.1</td><td><span class="down">-49.5%</span></td><td>7.4%</td><td>加购回流腰斩</td></tr><tr><td>搜索 · 商搜</td><td>7.8</td><td>6.9</td><td><span class="down">-11.2%</span></td><td>6.4%</td><td>店内/商城搜索小幅下滑</td></tr><tr><td>搜索 · 综搜</td><td>3.1</td><td>1.3</td><td><span class="down">-57.9%</span></td><td>1.2%</td><td>品类词心智走弱</td></tr><tr><td>私信消息 · 其他</td><td>7.9</td><td>4.2</td><td><span class="down">-46.4%</span></td><td>3.9%</td><td>私信回流下滑</td></tr><tr><td>站外跳转</td><td>6.2</td><td>3.6</td><td><span class="down">-41.7%</span></td><td>3.4%</td><td>站外引流下滑</td></tr><tr><td>私信消息 · 私信群聊</td><td>2.8</td><td>1.4</td><td><span class="down">-50.9%</span></td><td>1.3%</td><td>群聊回流减半</td></tr><tr><td>个人页</td><td>1.7</td><td>0.6</td><td><span class="down">-63.1%</span></td><td>0.6%</td><td>主页回访下滑</td></tr><tr><td>其他</td><td>4.3</td><td>2.2</td><td><span class="down">-48.3%</span></td><td>2.0%</td><td>长尾</td></tr><tr><td>视频内流 (笔记挂卡)</td><td>0.5</td><td>0.2</td><td><span class="down">-60.5%</span></td><td>0.2%</td><td>小体量</td></tr></tbody></table>
+<div class="note">🎯 <b>商卡诊断结论：</b>商卡 162.5w → 108.6w，几乎全部为自然流量（26年自然流量占商卡 99.8%），跌幅小于笔记，是全店更稳的货架盘。
+① <b>复购入口走弱：</b>订单页 108.7w→68.9w（-36.6%）、购物车页 -49.5%，两入口合计 124.7w→77.0w（-38.3%），与老客成交 -24.0% 方向一致；
+② <b>购物 Tab 是唯一大增量：</b>2.7w→10.5w（+293.0%），平台市集推荐对红薯干/地瓜干的承接有效；
+③ <b>搜索心智走弱：</b>综搜 -57.9%、商搜 -11.2%，笔记种草减少后"红薯干/地瓜干"品类词的主动搜索也在变少。8-11月可比段商卡 48.2w→39.6w（-17.9%），降幅明显小于笔记。<br>
+📌 口径：本表为人货场 dataset 1922「商卡DGMV」按场域入口大类/小类拆分；不含店播、笔记、K播载体的成交。</div>
+</div>
+<div class="section" id="s3"><h2><span class="sec-num">3</span>人群诊断</h2>
+<div class="sec-sub">新老客结构性迁移 · 人群画像与客单价特征</div>
+<div class="judge"><b>🎯 人群结构核心发现：下滑主要是"新客拉不进来"，老客盘相对稳住。</b>
+全期看，新客成交 <b>-60.8%</b>（387.2w → 151.7w），购买用户 181,245 → 74,794 人（-58.7%），贡献了全域降幅的约 83%；老客 -24.0%（203.2w → 154.5w），占比 34.4%→50.4%，成为第一成交来源。
+<b>8-11月可比段</b>：新客 102.0w → 41.9w（-59.0%），老客 58.5w → 55.4w（-5.4%）——下半年老客基本稳住，缺口集中在新客。
+客单价基本稳定（新客 21.4→20.3 元、老客 44.8→43.3 元），<b>是人少了，不是买得便宜了</b>。</div>
+<h3>3.1 新老客全维度对比</h3>
+<table><thead><tr><th>用户分层</th><th>2025 DGMV (万)</th><th>2026 DGMV (万)</th><th>2026 占比</th><th>购买用户数 (25→26)</th><th>客单价 (25→26)</th><th>DGMV 同比</th><th>8-11月可比段</th></tr></thead><tbody>
+<tr><td>老客</td><td>203.2</td><td>154.5</td><td>50.4%</td><td>45,337 → 35,657 (-21.4%)</td><td>44.8 → 43.3元</td><td><span class="down">-24.0%</span></td><td>58.5→55.4w（-5.4%）</td></tr>
+<tr><td>新客</td><td>387.2</td><td>151.7</td><td>49.6%</td><td>181,245 → 74,794 (-58.7%)</td><td>21.4 → 20.3元</td><td><span class="down">-60.8%</span></td><td>102.0→41.9w（-59.0%）</td></tr>
+</tbody></table>
+<h3>3.2 年龄段画像特征（年轻段流失最重，客群被动熟龄化）</h3>
+<table><thead><tr><th>年龄段</th><th>2025 成交 (万)</th><th>2026 成交 (万)</th><th>占比 (25→26)</th><th>日客单价 (25→26, 元)</th><th>同比走势</th></tr></thead><tbody><tr><td>40+</td><td>83.4</td><td>60.1</td><td>14.1% → 19.6%</td><td>38.7 → 39.1</td><td><span class="down">-27.9%</span> · 跃升第一大人群，最抗跌</td></tr><tr><td>31-35</td><td>97.0</td><td>52.0</td><td>16.4% → 17.0%</td><td>30.6 → 30.8</td><td><span class="down">-46.4%</span> · 第二大人群</td></tr><tr><td>26-30</td><td>117.2</td><td>50.9</td><td>19.9% → 16.6%</td><td>27.3 → 27.5</td><td><span class="down">-56.5%</span> · 原第一大人群，跌幅较大</td></tr><tr><td>年龄未知</td><td>90.9</td><td>49.5</td><td>15.4% → 16.2%</td><td>29.4 → 30.5</td><td><span class="down">-45.5%</span> · </td></tr><tr><td>36-40</td><td>73.0</td><td>48.5</td><td>12.4% → 15.8%</td><td>33.8 → 34.7</td><td><span class="down">-33.6%</span> · 相对抗跌</td></tr><tr><td>23-25</td><td>70.6</td><td>24.2</td><td>12.0% → 7.9%</td><td>24.7 → 25.2</td><td><span class="down">-65.6%</span> · 年轻段流失最重</td></tr><tr><td>19-22</td><td>47.2</td><td>16.4</td><td>8.0% → 5.4%</td><td>22.0 → 23.1</td><td><span class="down">-65.2%</span> · 年轻段流失最重</td></tr><tr><td>16-18</td><td>5.8</td><td>2.2</td><td>1.0% → 0.7%</td><td>22.1 → 22.9</td><td><span class="down">-62.0%</span> · 小基数</td></tr></tbody></table>
+<div class="note">🎯 <b>年龄诊断结论：</b>全年龄段都在下滑，但"越年轻跌得越多"：23-25（-65.6%）、19-22（-65.2%）跌幅最大，26-30（-56.5%）次之；40+（-27.9%）、36-40（-33.6%）最抗跌。
+第一大人群由 26-30 切换为 40+（占比 14.1%→19.6%，日客单最高 39.1 元）——这是"年轻人流失"带来的被动熟龄化，与笔记种草流量收缩方向一致；各段日客单价基本持平。</div>
+<h3>3.3 粉丝与私域资产</h3>
+<table><thead><tr><th>指标</th><th>2025年 1-11月</th><th>2026年 1-11月</th><th>变化</th><th>诊断</th></tr></thead><tbody>
+<tr><td>店铺粉丝数</td><td>22,631</td><td>46,263</td><td><span class="up">+104.4%</span></td><td>粉丝翻倍（新增涨粉 7,519→32,687）</td></tr>
+<tr><td>粉丝 DGMV</td><td>17.9w</td><td>78.0w</td><td><span class="up">+334.8%</span></td><td>粉丝变现大幅提升</td></tr>
+<tr><td>粉丝 DGMV 占比</td><td>3.04%</td><td>25.46%</td><td>+22.43pp</td><td><b>全年最亮眼的改善</b></td></tr>
+<tr><td>粉丝购买UV</td><td>5,918</td><td>34,272</td><td><span class="up">+479.1%</span></td><td>粉丝购买人数大增</td></tr>
+<tr><td>有效社群数</td><td>0 个</td><td>0 个</td><td>持平</td><td>无有效社群</td></tr>
+<tr><td>30天复购率</td><td>11.80%</td><td>13.68%</td><td>+1.88pp</td><td>复购率提升</td></tr>
+<tr><td>15日退款率</td><td>3.03%</td><td>3.31%</td><td>+0.28pp</td><td>小幅上升，仍健康</td></tr>
+</tbody></table>
+<div class="note">🎯 <b>私域诊断结论：</b>粉丝 22,631→46,263（+104.4%），粉丝DGMV 17.9w→78.0w、占比 3.04%→25.46%，30天复购率 +1.88pp——<b>关注关系与复购在变好，是本店最值得放大的存量资产</b>；
+但有效社群两年都是 0，订单页回流 -36.6%，老客主要靠自然回流而非被店铺主动召回，私域承接仍是低成本增量空间。</div>
+</div>
+<div class="section" id="s4"><h2><span class="sec-num">4</span>货品诊断</h2>
+<div class="sec-sub">价格带重构 · 类目结构 · 大单品退潮与集中度</div>
+<div class="judge"><b>🎯 货品诊断核心发现：</b>单一品类（红薯干/地瓜干）店铺，<b>20-50 元主力带腰斩、20 元内小规格成为第一成交带</b>：
+20-50元档 409.4w → 128.9w（-68.5%，占比 69.3%→42.1%）；0-20元档 158.1w → 172.4w（+9.1%，占比 26.8%→56.3%）；50-100元档 -83.6%。
+25年第一大单品"正宗红瑶地瓜干" 128.1w 大幅退潮，26年由"非油炸沙炒红薯条""软糯红薯干"接棒；日均在售商品 39→35 个、动销率 60.5%→51.5%——货盘收窄、动销变差，<b>第二增长曲线未形成</b>。</div>
+<h3>4.1 成交价格带结构重塑对比</h3>
+<div id="chart_price" class="chart"></div>
+<table><thead><tr><th>成交单价带</th><th>2025 (万)</th><th>2025 占比</th><th>2026 (万)</th><th>2026 占比</th><th>同比</th></tr></thead><tbody><tr><td>(0,20] 元</td><td>158.08</td><td>26.8%</td><td>172.39</td><td>56.3%</td><td><span class="up">+9.1%</span></td></tr><tr><td>(20,50] 元</td><td>409.38</td><td>69.3%</td><td>128.94</td><td>42.1%</td><td><span class="down">-68.5%</span></td></tr><tr><td>(50,100] 元</td><td>22.00</td><td>3.7%</td><td>3.61</td><td>1.2%</td><td><span class="down">-83.6%</span></td></tr><tr><td>其他</td><td>0.96</td><td>0.2%</td><td>1.29</td><td>0.4%</td><td><span class="up">+34.9%</span></td></tr></tbody></table>
+<div class="note">📌 价格带为人货场 dataset 1922「item价格带」口径（按 item 成交价分桶），合计与全域总盘存在小额边界差。</div>
+<h3>4.2 二级类目结构变迁</h3>
+<table><thead><tr><th>二级运营类目</th><th>2025 (万)</th><th>2026 (万)</th><th>同比</th><th>角色变化</th></tr></thead><tbody><tr><td>蜜饯/枣类/梅/果干/冻干</td><td>476.58</td><td>264.86</td><td><span class="down">-44.4%</span></td><td>🔴 主力类目（红薯干/地瓜干），明显回落</td></tr><tr><td>新鲜蔬菜/蔬菜制品</td><td>45.55</td><td>33.77</td><td><span class="down">-25.9%</span></td><td>🟡 玉米等，相对抗跌</td></tr><tr><td>零食坚果</td><td>29.58</td><td>0.00</td><td><span class="down">-100.0%</span></td><td>旧类目口径，26年基本消失</td></tr><tr><td>面点/西式速食</td><td>23.57</td><td>4.43</td><td><span class="down">-81.2%</span></td><td>🔴 豆沙包等，大幅回落</td></tr><tr><td>糕点/点心</td><td>9.94</td><td>2.04</td><td><span class="down">-79.4%</span></td><td>🔴 回落</td></tr><tr><td>山核桃/坚果/炒货</td><td>2.62</td><td>0.57</td><td><span class="down">-78.3%</span></td><td>🔴 小体量回落</td></tr><tr><td>糖果零食</td><td>0.61</td><td>0.56</td><td><span class="down">-9.2%</span></td><td>小体量</td></tr><tr><td>速食预制菜</td><td>1.07</td><td>0.00</td><td><span class="down">-100.0%</span></td><td>旧类目，26年无成交</td></tr><tr><td>甜点/甜品</td><td>0.72</td><td>0.00</td><td><span class="down">-100.0%</span></td><td>旧类目，26年无成交</td></tr></tbody></table>
+<div class="note">📌 主力类目「蜜饯/枣类/梅/果干/冻干」占全域 80.7%→86.5%，集中度进一步上升；类目为商品运营类目当日快照口径，「零食坚果/速食预制菜/甜点甜品」为 25 年旧类目树名称，跨年对比仅作参考；仅展示两年合计 0.5 万以上类目。</div>
+<h3>4.3 商品 TOP 10 结构变迁榜单（2026）</h3>
+<table><thead><tr><th>2026 Top 单品名称</th><th>2026 DGMV</th><th>均价</th><th>K播占比</th><th>商卡占比</th><th>笔记占比</th><th>店播占比</th><th>退款率</th><th>2025 同期基准</th></tr></thead><tbody><tr><td>非油炸沙炒红薯条原味不加糖红薯干嘎嘣脆儿时味道小零食…</td><td><b>68.6万</b></td><td>19元</td><td>0%</td><td>25%</td><td>74%</td><td>0%</td><td>2.4%</td><td>25年同名链接: 98.0w</td></tr><tr><td>原味红薯干不加糖地瓜干软糯香甜番薯干孕妇零食宝宝磨牙…</td><td><b>66.6万</b></td><td>21元</td><td>0%</td><td>39%</td><td>61%</td><td>0%</td><td>3.2%</td><td>25年无同名链接/新标题</td></tr><tr><td>不加糖红薯干原味地瓜干无添加番薯干0肪脂办公室磨牙</td><td><b>29.1万</b></td><td>22元</td><td>0%</td><td>51%</td><td>48%</td><td>0%</td><td>3.0%</td><td>25年无同名链接/新标题</td></tr><tr><td>新鲜现摘农家老式玉米小时候味道笨玉米苞米不甜不糯粗粮…</td><td><b>24.0万</b></td><td>30元</td><td>0%</td><td>22%</td><td>78%</td><td>0%</td><td>4.4%</td><td>25年同名链接: 45.2w</td></tr><tr><td>原味红薯干不加糖地瓜干软糯香甜孕妇办公室零食宝宝磨牙…</td><td><b>20.8万</b></td><td>22元</td><td>0%</td><td>32%</td><td>68%</td><td>0%</td><td>2.7%</td><td>25年同名链接: 56.9w</td></tr><tr><td>正宗红瑶地瓜干原味红薯干不加糖软糯香甜无添加儿童孕妇…</td><td><b>16.6万</b></td><td>24元</td><td>0%</td><td>21%</td><td>79%</td><td>0%</td><td>2.8%</td><td>25年无同名链接/新标题</td></tr><tr><td>新鲜现摘农家老式玉米小时候味道笨玉米老品种粗代餐早餐…</td><td><b>8.6万</b></td><td>25元</td><td>0%</td><td>36%</td><td>64%</td><td>0%</td><td>10.7%</td><td>25年无同名链接/新标题</td></tr><tr><td>正常发货-原味红薯干不加糖地瓜干软糯香甜孕妇零食宝宝…</td><td><b>7.2万</b></td><td>23元</td><td>0%</td><td>34%</td><td>66%</td><td>0%</td><td>6.3%</td><td>25年无同名链接/新标题</td></tr><tr><td>不加糖红薯干原味地瓜干无添加番薯干0肪脂粗粮办公室磨…</td><td><b>6.6万</b></td><td>22元</td><td>0%</td><td>58%</td><td>42%</td><td>0%</td><td>2.8%</td><td>25年同名链接: 58.2w</td></tr><tr><td>原味白霜地瓜干粗条农家红薯干传统老式味道健康零食软糯…</td><td><b>6.6万</b></td><td>28元</td><td>0%</td><td>20%</td><td>80%</td><td>0%</td><td>2.5%</td><td>25年无同名链接/新标题</td></tr></tbody></table>
+<h3>📦 2025 年同期 Top5 单品（对照）</h3>
+<table><thead><tr><th>2025 Top 单品名称</th><th>2025 DGMV</th><th>均价</th><th>商卡占比</th><th>笔记占比</th><th>退款率</th></tr></thead><tbody><tr><td>正宗红瑶地瓜干原味烤红薯mini带皮番薯软糯甜无添加…</td><td>128.1万</td><td>26元</td><td>19%</td><td>81%</td><td>2.0%</td></tr><tr><td>非油炸沙炒红薯条原味不加糖红薯干嘎嘣脆儿时味道小零食…</td><td>98.0万</td><td>19元</td><td>18%</td><td>82%</td><td>2.4%</td></tr><tr><td>不加糖红薯干原味地瓜干无添加番薯干0肪脂粗粮办公室磨…</td><td>58.2万</td><td>22元</td><td>43%</td><td>57%</td><td>3.9%</td></tr><tr><td>原味红薯干不加糖地瓜干软糯香甜孕妇办公室零食宝宝磨牙…</td><td>56.9万</td><td>22元</td><td>32%</td><td>68%</td><td>3.9%</td></tr><tr><td>新鲜现摘农家老式玉米小时候味道笨玉米苞米不甜不糯粗粮…</td><td>45.2万</td><td>29元</td><td>20%</td><td>80%</td><td>3.1%</td></tr></tbody></table>
+<div class="note">🎯 <b>商品诊断结论：</b>
+① <b>头部大单品退潮：</b>25年"正宗红瑶地瓜干"128.1w、"非油炸沙炒红薯条"98.0w 两条链接撑起盘子，26年红瑶地瓜干同名链接大幅缩水，红薯条降至 68.6w；
+② <b>软糯红薯干接棒：</b>"原味红薯干不加糖地瓜干软糯香甜"系列 26年成为第二大单品，是全店少数增长的品；
+③ <b>集中度高：</b>Top10 合计 254.8w 占全域 83.2%（25年 487.9w、占 82.6%），实质是"红薯干/地瓜干 + 玉米"的多规格链接组合；
+④ <b>笔记依赖贯穿单品：</b>Top 链接笔记占比普遍 50-80%，笔记拿量下滑直接传导到单品；退款率多在 2-4%，玉米个别链接偏高需关注。<br>
+⚠️ 商家多次修改商品标题，25年基准按"商品名称完全一致"匹配会显示为新标题，同一商品跨年对比以链接 ID 为准；item 均价为过去30天平均成交价。</div>
+</div>
+<div class="section" id="s5"><h2><span class="sec-num">5</span>诊断结论 &amp; 行动建议</h2>
+<div class="sec-sub">关键风险归因 · 年货节与 2027 战略建议</div>
+<div class="judge"><b>【定性结论：笔记单引擎失速 + 新客拉新断档，总盘 -48.1%；老客与粉丝在变好，是"存量稳、增量断"的一年】</b><br><br>
+小新糯叽叽的店 2026年1-11月 590.4w → 306.2w（-284.2w）：笔记 -230.4w（-53.9%）是绝对主减项，商卡 -53.9w；店播 0、K播千元级，没有第二引擎对冲。1-7月 -51.4%，8-11月 -39.4%。<br><br>
+亮点：<b>商笔转化效率提升</b>（商品点击率 +1.65pp、转化率 +1.35pp）、<b>粉丝翻倍且粉丝成交占比 3.0%→25.5%</b>、<b>30天复购率提升</b>、<b>下半年老客基本稳住</b>（8-11月 -5.4%）、<b>购物 Tab 放量</b>。<br><br>
+三大隐忧：<b>① 笔记单篇拿量下滑</b>——篇均曝光 388→218，叠加新发 -18.7%；<b>② 新客拉新断档</b>——新客 181,245→74,794 人，年轻段流失最重；<b>③ 单一品类 + 单载体</b>——主力类目占比 86%、笔记占比 64%，店播/K播未开发。</div>
+<h3>💡 核心复盘结论</h3>
+<table><thead><tr><th>级别</th><th>发现</th><th>关键数据</th></tr></thead><tbody>
+<tr><td><span class="pill green">POSITIVE</span></td><td>粉丝与复购改善</td><td>粉丝 22,631→46,263；粉丝DGMV +334.8%；30天复购率 +1.88pp</td></tr>
+<tr><td><span class="pill green">POSITIVE</span></td><td>商笔转化效率提升</td><td>商品点击率 +1.65pp；转化率 +1.35pp；GPM +4.8%</td></tr>
+<tr><td><span class="pill green">POSITIVE</span></td><td>购物 Tab 放量</td><td>2.7w→10.5w（+293.0%）</td></tr>
+<tr><td><span class="pill red">CRITICAL</span></td><td>商笔单篇拿量下滑</td><td>篇均曝光 -43.8%；新发 -18.7%；商笔窄口径 -53.8%</td></tr>
+<tr><td><span class="pill red">CRITICAL</span></td><td>新客拉新断档</td><td>新客成交 -60.8%、人数 -58.7%；贡献总降幅约 83%</td></tr>
+<tr><td><span class="pill orange">WARN</span></td><td>头部单品退潮、货盘收窄</td><td>Top10 占 83.2%；在售商品 39→35；动销率 -9.06pp</td></tr>
+<tr><td><span class="pill orange">WARN</span></td><td>复购入口与搜索走弱</td><td>订单页 -36.6%；综搜 -57.9%</td></tr>
+<tr><td><span class="pill orange">WARN</span></td><td>店播 / K播 / 社群空白</td><td>店播 0；K播 1,424 元；有效社群 0 个</td></tr>
+</tbody></table>
+<h3>📋 AM 建议行动清单</h3>
+<div class="action"><b class="tag">P0 · 提升笔记单篇拿量能力</b><br>
+• 现状与危害：篇均曝光 388→218、新发 2,458→1,998 篇，笔记点击率 -0.82pp；商品点击、转化都在提升，缺的是进池拿量。<br>
+• 落地动作：① 复盘 25年3-5月爆发期笔记的选题/封面/开头结构，做成可复用模板；② 选题回到"办公室解馋/孕期零食/儿时味道/控糖粗粮"等真实场景，减少同质化批量发布；③ 发布量恢复到 25年水位，并对点击率高的笔记小额加热放大。</div>
+<div class="action"><b class="tag">P0 · 年货节拉新，补新客缺口</b><br>
+• 现状与危害：新客 181,245→74,794 人（-58.7%），23-25 / 19-22 岁年轻段流失最重；1月是26年唯一同比增长月（+57.5%）。<br>
+• 落地动作：年货节前 2 周集中投放红薯干/地瓜干组合装种草笔记，主推 20-50 元组合档承接礼赠需求；配合购物 Tab 与商搜做新客券，目标 1-3月新客人数回到 25年同期水位。</div>
+<div class="action"><b class="tag">P1 · 第二增长曲线（新品 + 规格）</b><br>
+• 现状与危害：主力类目占比 86%、Top10 占 83%，红瑶地瓜干等头部链接退潮后缺少接棒品。<br>
+• 落地动作：放大"软糯红薯干"增长势能，作为第一主推；玉米、白霜地瓜干做差异化口感组合；补齐 20-50 元档多规格装，修复主力价格带。</div>
+<div class="action"><b class="tag">P1 · 老客私域承接</b><br>
+• 现状与危害：粉丝 46,263、粉丝成交占比 25.5%，但有效社群为 0，订单页回流 -36.6%。<br>
+• 落地动作：建立 1-2 个粉丝群，包裹卡/订单页引导入群；群内每周 2 次上新/福利卡片与复购券，目标粉丝成交占比 30%+、订单页回流止跌。</div>
+<div class="action"><b class="tag">P2 · 店播与 K播小样本试水</b><br>
+• 现状与危害：店播两年为 0；K播 24 位主播、1,424 元，单场极小。<br>
+• 落地动作：以每周 2-3 场、每场 2 小时的轻量店播演示软糯/嘎嘣脆/白霜口感差异，承接老客复购；K播优先选择美食垂类中腰部买手做专属款测试，先验证单场成交再扩大。</div>
+<div class="action"><b class="tag">P2 · 数据待补齐</b><br>
+• 同行水位基准（行业×分层）、商笔逐笔阅读PV、投广 ROI、Top 商品按链接 ID 跨年对齐本次未取；下期补齐后评估内容漏斗完整效率。</div>
+<h3>数据口径与真实性回执说明</h3>
+<div class="footer">
+本复盘数据经由 RedBI 注册 DQ 接口与数据集取数（单商家增量宽表、人货场成交分析 1922、单商品增量宽表、直播订单分析 4761、直播间宽表 5574 等），商家筛选：小新糯叽叽的店（63ef480836c40c000132be7f）；<br>
+对比口径：2026-01-01~11-30 对比 2025-01-01~11-30 同比，两个窗口独立取数（各 334 天）；另取 8-01~11-30 可比段（载体 / 商笔 / 新老客）观察下半年走势；<br>
+已知边界：载体归因合计与全域总盘存在小额归因差；笔记载体归因与商笔窄口径分列；K播载体归因与直播订单分析口径不同；Top 买手基于主播 Top20 明细聚合；曝光商笔数为日累计；商品跨年对比按名称匹配；DGMV 绝对量对外汇报以苍穹为准。<br>
+生成时间：2026-12-01 16:18:47 · DIBP 数据领域专家
+</div></div>
+<script>
+var cm=echarts.init(document.getElementById('chart_month'));
+cm.setOption({tooltip:{trigger:'axis'},legend:{bottom:0},grid:{left:50,right:20,top:20,bottom:40},
+xAxis:{type:'category',data:["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月"]},yAxis:{type:'value',name:'DGMV (万)'},
+series:[{name:'2025年',type:'line',smooth:true,data:[22.2, 34.3, 72.7, 102.3, 82.1, 62.6, 53.7, 50.8, 35.6, 41.6, 32.5]},{name:'2026年',type:'line',smooth:true,data:[35.0, 16.9, 51.0, 37.3, 21.1, 24.5, 23.2, 32.7, 21.3, 22.1, 21.1]}]});
+var cp=echarts.init(document.getElementById('chart_price'));
+cp.setOption({tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},legend:{bottom:0},grid:{left:50,right:20,top:20,bottom:40},
+xAxis:{type:'category',data:["(0,20]元", "(20,50]元", "(50,100]元", "其他"]},yAxis:{type:'value',name:'DGMV (万)'},
+series:[{name:'2025年',type:'bar',data:[158.1, 409.4, 22.0, 1.0]},{name:'2026年',type:'bar',data:[172.4, 128.9, 3.6, 1.3]}]});
+window.addEventListener('resize',function(){cm.resize();cp.resize();});
+</script></div></body></html>
